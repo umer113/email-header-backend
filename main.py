@@ -263,8 +263,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:8501", "http://127.0.0.1:8501"],  # Streamlit default ports
-    allow_credentials=True,
+    allow_origins=["*"],      
     allow_methods=["*"],
     allow_headers=["*"],
 )
